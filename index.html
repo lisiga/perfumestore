@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>LUXE Essence Perfume</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(to right, #1a1a1a, #3a3a3a);
+            color: white;
+            line-height: 1.6;
+        }
+
+        header {
+            height: 100vh;
+            background: url('https://images.unsplash.com/photo-1594035910387-fea47794261f') no-repeat center center/cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 60px;
+            letter-spacing: 5px;
+        }
+
+        header p {
+            font-size: 20px;
+            margin: 20px 0;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background: gold;
+            color: black;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: white;
+            color: black;
+        }
+
+        section {
+            padding: 60px 10%;
+            text-align: center;
+        }
+
+        .about {
+            background: #222;
+        }
+
+        .about h2 {
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+
+        .notes {
+            display: flex;
+            justify-content: space-around;
+            margin-top: 40px;
+            flex-wrap: wrap;
+        }
+
+        .note-box {
+            background: #333;
+            padding: 30px;
+            margin: 15px;
+            border-radius: 10px;
+            width: 250px;
+            transition: 0.3s;
+        }
+
+        .note-box:hover {
+            transform: translateY(-10px);
+            background: #444;
+        }
+
+        footer {
+            background: black;
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div>
+            <h1>LUXE ESSENCE</h1>
+            <p>Unleash Your Signature Scent</p>
+            <a href="#about" class="btn">Discover More</a>
+        </div>
+    </header>
+
+    <section id="about" class="about">
+        <h2>About The Fragrance</h2>
+        <p>
+            LUXE Essence is crafted for those who embrace elegance and confidence.
+            A perfect blend of freshness, warmth, and sensual depth.
+        </p>
+
+        <div class="notes">
+            <div class="note-box">
+                <h3>Top Notes</h3>
+                <p>Bergamot, Lemon, Pink Pepper</p>
+            </div>
+
+            <div class="note-box">
+                <h3>Heart Notes</h3>
+                <p>Jasmine, Rose, Lavender</p>
+            </div>
+
+            <div class="note-box">
+                <h3>Base Notes</h3>
+                <p>Vanilla, Musk, Sandalwood</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        © 2026 LUXE Essence Perfume | Designed with Elegance
+    </footer>
+
+</body>
+</html>
